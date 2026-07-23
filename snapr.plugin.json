@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "dev.snapr.ocr-markdown",
+  "name": "Gemini OCR to Markdown",
+  "version": "0.1.0",
+  "description": "Extracts visible text and document structure from a capture into Markdown using Gemini.",
+  "runners": {
+    "darwin": { "command": ".venv/bin/python", "args": ["plugin.py"] },
+    "win32": { "command": ".venv\\Scripts\\python.exe", "args": ["plugin.py"] }
+  },
+  "actions": [
+    {
+      "id": "extract-markdown",
+      "name": "Extract Markdown with Gemini",
+      "description": "Send the capture to Gemini and preserve the visible text and layout as Markdown.",
+      "accepts": ["image"]
+    }
+  ]
+}
